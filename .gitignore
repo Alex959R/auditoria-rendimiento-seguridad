@@ -1,0 +1,9 @@
+# Credenciales y datos de prueba: nunca se suben
+token-prueba.txt
+credenciales-prueba.txt
+targets*.txt
+*.bin
+*.csv
+data/
+*.sqlite3
+.env

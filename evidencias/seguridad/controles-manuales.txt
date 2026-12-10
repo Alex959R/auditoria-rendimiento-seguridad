@@ -1,0 +1,41 @@
+Pruebas manuales de controles de seguridad - Punto Moto API
+Fecha: 2026-12-09 23:23 (hora de Colombia)
+Objetivo: http://127.0.0.1:8765 (backend de prueba con Waitress, base de datos de prueba)
+Herramienta: curl.exe (Windows) y PowerShell
+La credencial de prueba de la aplicación se omite en este archivo.
+
+6.1 Sin credencial de la aplicación
+{"code": "invalid_app_token", "message": "Falta la credencial de la aplicación o no es válida.", "fields": {}}  HTTP 401
+
+6.2 Con credencial correcta
+{"status":"ok","version":"0.11.0","server_time":"2026-12-09T23:23:11.595534-05:00"}  HTTP 200
+
+6.3 Búsqueda sin sesión de usuario
+{"code":"not_authenticated","message":"Las credenciales de autenticación no se proveyeron.","fields":{}}  HTTP 401
+
+6.4 Búsqueda con token de sesión falso
+{"code":"authentication_failed","message":"Token inválido.","fields":{}}  HTTP 401
+
+6.5 Cabecera Host ajena (Host: atacante.com)
+HTTP 400
+
+6.6 Origen no permitido (Origin: http://sitio-malicioso.com)
+{"code": "origin_not_allowed", "message": "El origen de la solicitud no está permitido.", "fields": {}}  HTTP 403
+
+6.7 Once intentos de login con usuario y contraseña incorrectos
+Intento 1 -> HTTP 400
+Intento 2 -> HTTP 400
+Intento 3 -> HTTP 400
+Intento 4 -> HTTP 400
+Intento 5 -> HTTP 400
+Intento 6 -> HTTP 400
+Intento 7 -> HTTP 400
+Intento 8 -> HTTP 400
+Intento 9 -> HTTP 400
+Intento 10 -> HTTP 400
+Intento 11 -> HTTP 429
+
+6.8 Dirección en la que escucha la API
+LocalAddress LocalPort
+------------ ---------
+127.0.0.1         8765

@@ -1,0 +1,8 @@
+﻿Requests      [total, rate, throughput]         100, 10.11, 10.10
+Duration      [total, attack, wait]             9.9s, 9.891s, 8.649ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  7.827ms, 25.825ms, 10.249ms, 16.74ms, 85.016ms, 444.577ms, 489.035ms
+Bytes In      [total, mean]                     8300, 83.00
+Bytes Out     [total, mean]                     0, 0.00
+Success       [ratio]                           100.00%
+Status Codes  [code:count]                      200:100  
+Error Set:
