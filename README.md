@@ -7,8 +7,8 @@ Programa: **Análisis y Desarrollo de Software**.
 
 | Integrante | Rol principal |
 |---|---|
-| Jhon Alex Rosero Gallego | Prueba de carga con Vegeta, análisis y documentación |
-| Juan David Cabrera Jaller | Prueba de seguridad con OpenVAS |
+| Jhon Alex Rosero Gallego - Andres Fernando Vidal | Prueba de carga con Vegeta, análisis y documentación |
+| Juan David Cabrera Jaller - Cesar Agusto Paz | Prueba de seguridad con OpenVAS |
 
 Los dos integrantes comprendemos ambas pruebas y podemos explicarlas en la sustentación.
 
